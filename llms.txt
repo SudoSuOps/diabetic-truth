@@ -15,6 +15,8 @@ factual statement is traceable to a named guideline or government health source.
 
 ## Guides
 - [Diabetic Foot Care, Sourced](https://diabetictruth.org/foot-care-daily): the daily foot check, safe washing and moisturizing, what to never do, when to call a clinician, and exam schedule — cited to NIDDK (NIH) and IWGDF 2023.
+- [Diabetic Neuropathy, Sourced](https://diabetictruth.org/neuropathy): what it is, the four types, why it threatens the feet, and how to slow it — cited to NIDDK (NIH).
+- [Know Your Numbers (A1C), Sourced](https://diabetictruth.org/know-your-numbers): what the A1C test measures, the exact thresholds (normal <5.7%, prediabetes 5.7–6.4%, diabetes ≥6.5%), the common under-7% goal, and how often to test — cited to NIDDK (NIH).
 
 ## Primary sources we cite
 - NIDDK (NIH) — Diabetes & Foot Problems: https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems
