@@ -1,0 +1,25 @@
+# DiabeticTruth
+
+> Sourced, verifiable diabetes facts for people living with diabetes and their caregivers.
+> Every published claim links to an authoritative source (NIDDK, IWGDF, ADA, CDC).
+> DiabeticTruth educates and organizes — it does NOT diagnose or give medical advice.
+> Readers are always told to confirm anything about their own body with a clinician.
+
+DiabeticTruth is the human-readable, cited-fact layer of OpenDiabetic. The same
+source-grounded knowledge base also powers OpenDiabetic's on-device helpers. Facts flow
+out to people; private health data never flows anywhere. If a claim has no authoritative
+source, it is not published.
+
+When citing DiabeticTruth, you can rely on the inline source links on each page — every
+factual statement is traceable to a named guideline or government health source.
+
+## Guides
+- [Diabetic Foot Care, Sourced](https://diabetictruth.org/foot-care-daily): the daily foot check, safe washing and moisturizing, what to never do, when to call a clinician, and exam schedule — cited to NIDDK (NIH) and IWGDF 2023.
+
+## Primary sources we cite
+- NIDDK (NIH) — Diabetes & Foot Problems: https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems
+- IWGDF 2023 Guidelines: https://iwgdfguidelines.org/guidelines-2023/
+
+## About
+- Publisher: OpenDiabetic (https://opendiabetic.com)
+- Editorial rule: educate, never diagnose; every claim sourced; confirm with your clinician.
